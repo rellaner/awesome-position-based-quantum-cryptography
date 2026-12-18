@@ -84,6 +84,7 @@ quantum cryptography protocols against entanglement attacks (2011)](https://doi.
 - C. C. W. Lim, F. Xu, G. Siopsis, E. Chitambar, P. G. Evans, and B. Qi: [Loss-tolerant quantum secure positioning with weak laser sources (2016)](https://doi.org/10.1103/PhysRevA.94.032315) - Studies a version of the protocol with separable inputs. Proves full loss tolerance and studies practical implementation based on decoy states.
 - R. Allerstorfer, H. Buhrman, F. Speelman, P. Verduyn Lunel: [On the role of quantum communication and loss in attacks on quantum position verification (2022)](https://arxiv.org/abs/2208.04341) - Proves a 3/4 upper bound on the success probability of unentangled attacks.
 - R. Allerstorfer, M. Christandl, D. Grinko, I. Nechita, M. Ozols, D. Rochette, and P. Verduyn Lunel: [Monogamy of highly symmetric states (2025)](https://doi.org/10.1007/s00220-025-05483-3) - The results in this paper imply a $\ln(2) \approx 0.69$ upper bound on the success probability of unentangled attacks.
+- N. Abdul-Hadi: [Quantum Proof of Presence (2026)](https://github.com/nazeeh111/Quantum-Proof-of-Presence) - Streaming two-setting Bell position-verification protocol, soundness analysis, and standalone prefix certificate checker.
 
 ### Other protocols
 
